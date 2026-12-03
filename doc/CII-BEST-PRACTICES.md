@@ -39,7 +39,7 @@ repos use
 | Documentation (basics + how-to) | MET | `README.md`, `SECURITY.md`, `CONTRIBUTING.md`, `STYLE.md`, `test/README.md` |
 | Documentation quick-start | MET | `README.md` §"Quick start" |
 | English for the project | MET | All docs are English |
-| Maintainer-direct contact | MET | `sebastian.rousseau@gmail.com` (`SECURITY.md`, `SUPPORT.md`) |
+| Maintainer-direct contact | MET | [GitHub private reporting](https://github.com/sebastienrousseau/rustdev/security/advisories/new) (`SECURITY.md`, `SUPPORT.md`) |
 
 ### Change control
 
@@ -58,7 +58,7 @@ repos use
 | Bug-report process documented | MET | `.github/ISSUE_TEMPLATE/`, `SUPPORT.md` |
 | Responses to bug reports | MET | Maintainer triages Issues; `SUPPORT.md` sets expectations |
 | Vulnerability report process | MET | `SECURITY.md` — private GitHub Security Advisory or email |
-| Private vuln reporting supported | MET | `SECURITY.md` — advisory + `sebastian.rousseau@gmail.com` |
+| Private vuln reporting supported | MET | `SECURITY.md` — GitHub private vulnerability reporting |
 | Vuln report initial response ≤ 14 days | MET | `SECURITY.md` states 48 h initial response, fix/mitigation plan ≤ 7 days |
 
 ### Quality

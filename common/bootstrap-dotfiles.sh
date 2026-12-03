@@ -19,7 +19,7 @@ set -euo pipefail
 : "${DOTFILES_REF:=main}"
 : "${DOTFILES_DEST:=$HOME/.dotfiles}"
 : "${GIT_NAME:=Sebastien Rousseau}"
-: "${GIT_EMAIL:=sebastian.rousseau@gmail.com}"
+: "${GIT_EMAIL:=sebastienrousseau@users.noreply.github.com}"
 
 echo "[langdev] cloning dotfiles ${DOTFILES_REPO}@${DOTFILES_REF}"
 rm -rf "$DOTFILES_DEST"

@@ -16,7 +16,7 @@ SCRIPT="common/bootstrap-dotfiles.sh"
   stublog_has "chezmoi apply --source"
   [ -f "$HOME/.config/chezmoi/chezmoi.toml" ]
   grep -q 'git_name = "Sebastien Rousseau"' "$HOME/.config/chezmoi/chezmoi.toml"
-  grep -q 'git_email = "sebastian.rousseau@gmail.com"' "$HOME/.config/chezmoi/chezmoi.toml"
+  grep -q 'git_email = "sebastienrousseau@users.noreply.github.com"' "$HOME/.config/chezmoi/chezmoi.toml"
   grep -q 'git_signingformat = "ssh"' "$HOME/.config/chezmoi/chezmoi.toml"
   [ -f "$HOME/.dotfiles.commit" ]
 }
