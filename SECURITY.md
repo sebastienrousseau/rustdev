@@ -17,7 +17,7 @@ into each `<language>dev` repo via `make sync-common`.
 Report security vulnerabilities privately by opening a
 [GitHub Security Advisory](https://github.com/sebastienrousseau/langdev/security/advisories/new)
 on the affected repository, or by emailing
-**sebastian.rousseau@gmail.com**.
+[GitHub private reporting](https://github.com/sebastienrousseau/rustdev/security/advisories/new).
 
 **Do not open a public issue for a security report.**
 
